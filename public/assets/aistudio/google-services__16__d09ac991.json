@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "954896144400",
+    "project_id": "elwataniatvapp",
+    "storage_bucket": "elwataniatvapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954896144400:android:3067399b4d0f72d3f69295",
+        "android_client_info": {
+          "package_name": "com.elwataniatv.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "954896144400-cdv31kpbh541934h1mkehq1m91ertgpd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAufjIfl59TLbXEdJ1mvLS_8NgrUkySz7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "954896144400-cdv31kpbh541934h1mkehq1m91ertgpd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

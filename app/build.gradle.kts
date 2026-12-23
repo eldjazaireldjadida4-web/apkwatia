@@ -34,8 +34,11 @@ if (hasGoogleServices) {
     apply(plugin = "com.google.gms.google-services")
     apply(plugin = "com.google.firebase.crashlytics")
 } else {
+    logger.warn(
+        "google-services.json not found — debug builds will run using local fallback data without Firebase sync."
+    )
     tasks.configureEach {
-        if (name in setOf("packageDebug", "packageRelease", "bundleDebug", "bundleRelease")) {
+        if (name in setOf("packageRelease", "bundleDebug", "bundleRelease")) {
             doFirst {
                 throw GradleException(
                     "Cannot build an installable APK/AAB without google-services.json for com.elwataniatv.app. Add the Android client config locally at app/google-services.json or the project root."
